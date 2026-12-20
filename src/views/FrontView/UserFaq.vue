@@ -3,7 +3,7 @@
     <div class="card border-0 rounded-0 bg-dark text-white mb-5">
       <div class="filters" style="
                                                               height: 200px;
-                                                              background-image: url(https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1678266182222.jpg?GoogleAccessId=firebase-adminsdk-zzty7%40vue-course-api.iam.gserviceaccount.com&Expires=1742169600&Signature=Ly1lQwUT0i8McpHti3b%2B0N%2FhZ3A6WDBd%2FxW1SFhHNZqU8z%2BoIgsYXRyV0PBTWHu0euG4Hu5Q9qEP%2FtThiw%2BnOUrBTEapX%2BVzUk%2F6ieSGh2mfacO7609ZmcI2wrn9nGQPb%2FKTa%2FMuFVRm%2Fx1KE7YgIhIj3lyMjYqlox%2Fd0dHAvTkYd2NMbMbmq5hcnv3LYUY%2BzedJBPklgv3EQ9R66ceT5JFEYxR0viTVTGkSsPPUZaWqP5L4A8a51nHiE5MNhGe7phKRRwHQ00cYIv1zZcC7d5BYhTtEiJr02z0WyUMpSX7UZw%2FT87nGv1tvPDeHWmIH%2B5dq4Kr%2F5%2FgbejqUwi21cQ%3D%3D);
+                                                              background-image: url(https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1678266182222.jpg);
                                                               background-size: cover;
                                                               background-position: center center;
                                                               background-attachment: fixed;

@@ -6,7 +6,7 @@
           <div class="row g-0">
             <div class="col-md-6 col-lg-5 d-none d-md-block">
               <img
-                src="https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1673936209323.jpg?GoogleAccessId=firebase-adminsdk-zzty7%40vue-course-api.iam.gserviceaccount.com&Expires=1742169600&Signature=XKARezhpB%2BB4ydZYqOXEGO20Y84ZhUsdDDlSY2gSmws2bpL6XJ2Fb7bHCLQfejWFsuOxeBiMer4Vky8Q5FVqk3z%2FckqpgqNQb4OHOlnxahugf4uk6lW2FnhNOKhCbfj%2FUZ44%2BFA7FbkzS2Za3RVzNzHzzwo5kViMvdfZJR0vij0zd%2B8fIJoG0O3QJ%2B3X2lqD853pDZF2d5kxh6sJI7gH%2FRrwtLXWNjwINuKKuh5ugmNeLPLerFwqZDNG9UbB5vnjCamhTfrEbgMER%2B2FPU1ifmHAEUB1FQGgTgrBS2B2UK8XoLceVnINRUzqbZzc2AFoCbgwuNe9P9CBVwRcwHHaoQ%3D%3D"
+                src="https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1673936209323.jpg"
                 alt="login form" class="img-fluid h-100" style="border-radius: 1rem 0 0 1rem;" />
             </div>
             <div class="col-md-6 col-lg-7 d-flex align-items-center">
