@@ -135,7 +135,7 @@
       <div class="row  g-0" data-aos="fade-up" data-aos-duration="1000">
         <div class="col-md-4 ">
           <img
-            src="https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1678412947710.jpg?GoogleAccessId=firebase-adminsdk-zzty7%40vue-course-api.iam.gserviceaccount.com&Expires=1742169600&Signature=CYhdBaempuovMGV3FPUTzGQmJcdxUexOR467IoCP9DarD7hVxsoChQoJEpcQonaOLAIf6LmfW%2BTKiosIMI%2B4pDVXs8aWEuPLztC1HvW4maWwvShTy%2B8P24ocifrgegJj%2BRZEwoxD%2BPQQnH6oblI5%2F88b5pGyuM%2FdIPGBkfR%2FrVm8AR9HQpwwWGKaFaew1lHn7AJqKGK4D1EPvBwobuXfA0kprnCJ%2FO4TZybWyjtAfGk%2Bj9dlqGmVgFECfYqGbe5FQc%2B%2BDXwjl5x2ViiDyvBOZy4YNR9x6bAIuMClxlX1UFV8F0qk9K6Bu%2FaYDcgd2UrjHD9HibNeAhMOtoUbZZecQw%3D%3D"
+            src="https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1678412947710.jpg"
             :alt="product.title" class="img-fluid rounded-5 p-5 border " />
         </div>
         <div class="col-md-6 m-auto text-start p-5">
@@ -148,7 +148,7 @@
       <div class="row g-0   justify-content-between mt-10" data-aos="fade-up" data-aos-duration="1000">
         <div class="col-md-4 ">
           <img
-            src="https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1678412966133.jpg?GoogleAccessId=firebase-adminsdk-zzty7%40vue-course-api.iam.gserviceaccount.com&Expires=1742169600&Signature=ofuv2yWPXt6RCDCGBCyvzZsL3r3QKMkCdAWXaJCr3XKCkozruqo20ZRjv9hItJC5aOOC5j5xRYk22xs1sc%2BGS9JqVumbx6gWqQln9hD%2FGv864nNMi6r59M03iyo70k8qioUgfKlPfwc2p1IYwTR%2BYi3UK793aePqWW3c58ompTHf5joUklU7URm4yKRIlpZ00zoWXHkF%2FsOG%2BuJQFA3VYmqp6UkaakCJtuKcCzflXWE78UdbX6ZrnFLFGLaco7nu%2F0owWQWFv5StN3sSiodp9M9ploeWsw2ray0419j6FLNuP2q7Kdpz6Po9RvSyWCu%2FPzkfofzecXdGbB%2FeqmTINw%3D%3D"
+            src="https://storage.googleapis.com/vue-course-api.appspot.com/jiangs2023/1678412966133.jpg"
             alt="防疫樂活" class="img-fluid rounded-5 p-5 border" />
         </div>
         <div class="col-md-6 m-auto text-start m-0 p-5">
